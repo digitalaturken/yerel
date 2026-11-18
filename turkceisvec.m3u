@@ -1,4 +1,16 @@
 #EXTM3U
+#EXTINF:-1,Bein Movies Turk
+https://65.108.239.207/bsturk/index.m3u8
+#EXTINF:-1,Movie Smart Turk
+https://65.108.239.207/mvturk/index.m3u8
+#EXTINF:-1,Flux Akasya
+https://a8.radyotelekom.com.tr:3232/stream/play.m3u8
+#EXTINF:-1,Cine 1
+https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
+#EXTINF:-1,TV 2
+https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2_1080p.m3u8
+#EXTINF:-1,TV 4
+https://turkmedya-live.ercdn.net/tv4/tv4_1080p.m3u8
 #EXTINF:-1,TRT 1
 https://tv-trt1.medya.trt.com.tr/master_1080.m3u8
 #EXTINF:-1,SHOWTV
@@ -7,14 +19,12 @@ https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_720p.m3u8
 #EXTINF:-1,KANAL D
 https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
+#EXTINF:-1,KANAL D 2
+https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/kanald/kanald.m3u8
 #EXTINF:-1,SHOWMAX
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax_1080p.m3u8
-#EXTINF:-1,TV 2
-https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2_1080p.m3u8
 #EXTINF:-1,A2 TV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_1080p.m3u8
-#EXTINF:-1,TV 4
-https://turkmedya-live.ercdn.net/tv4/tv4_1080p.m3u8
 #EXTINF:-1,BEYAZ TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
 #EXTINF:-1,360 TV
@@ -27,6 +37,8 @@ https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/chunks.m3u8
 #EXTINF:-1,KANAL 7
 https://kanal7-live.daioncdn.net/kanal7/kanal7_720p.m3u8
+#EXTINF:-1,TV 8
+https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8.m3u8
 #EXTINF:-1,TV 8,5
 https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk_1080p.m3u8
 #EXTINF:-1,ATV
@@ -70,9 +82,19 @@ https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
 #EXTINF:-1,KON TV
 https://canli.kontv.com.tr/live/kontv.m3u8?hls_ctx=4787n46s
 #EXTINF:-1,NOWTV
-https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
-#EXTINF:-1,Number1 Dance
-https://list.iptvcat.com/my_list/s/0a243a0f3563893e9704f0ddb8439882.m3u8
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+#EXTINF:-1,Deniz Postası TV
+https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/chunks.m3u8
+#EXTINF:-1,Mor TV
+https://live.euromediacenter.com/tvmor/index.m3u8
+#EXTINF:-1,Kanal B
+https://tv.kanalb.tr/hls/kanalb/index.m3u8
+#EXTINF:-1,Power Türk TV
+https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
+#EXTINF:-1,Number One Türk
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/playlist.m3u8
+#EXTINF:-1,TRT Belgesel
+https://tv-trtbelgesel.medya.trt.com.tr/master_1440.m3u8
 #EXTINF:-1,STAR TV
 https://tr.canlitv.watch/cixo/p/cf7a81ea05fdacfe4b49.m3u8?u=aHR0cHM6Ly9kb2d1cy5kYWlvbmNkbi5uZXQvc3RhcnR2L3N0YXJ0dl83MjBwLm0zdTg_c2lnPThhNjc5OTUxMTM4ZjY4ZWM4ZmZkMzA5ZjUyZGI0NDE0JnNpZD04YmJhanVwcHM0bDEmYXBwPWEyMGFjNDFlLWJkYzMtNGFhMS05MzRkLTI2YjQ4NDQ4MGFjOSZjZT0z&k=61&y=1&i=0
 #EXTINF:-1,STAR TV2
