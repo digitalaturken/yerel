@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1,svt1
-https://svt-live-channel.akamaized.net/l4/se/svt1/manifest.mpd
+https://svt-live-channel.akamaized.net/l4/se/svt1/master-fmp4.m3u8?defaultSubLang=1&format=hls
 #EXTINF:-1,svt2
 https://svt-live-channel.akamaized.net/l6/se/svt2/manifest.mpd
 #EXTINF:-1,svtk
