@@ -11,8 +11,8 @@ https://a8.radyotelekom.com.tr:3232/stream/play.m3u8
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
 #EXTINF:-1,TV 2
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2_1080p.m3u8
-#EXTINF:-1,TV 4
-https://turkmedya-live.ercdn.net/tv4/tv4_1080p.m3u8
+#EXTINF:-1,ATV
+https://taraftarium24.best/cdn/atv/tracks-v1a1/mono.m3u8
 #EXTINF:-1,BEYAZ TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
 #EXTINF:-1,SHOWTV
