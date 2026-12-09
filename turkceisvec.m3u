@@ -11,6 +11,8 @@ https://a8.radyotelekom.com.tr:3232/stream/play.m3u8
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
 #EXTINF:-1,TV 2
 https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2_1080p.m3u8
+#EXTINF:-1,TV 4
+https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8
 #EXTINF:-1,ATV
 https://taraftarium24.best/cdn/atv/tracks-v1a1/mono.m3u8
 #EXTINF:-1,BEYAZ TV
@@ -19,8 +21,6 @@ https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
 #EXTINF:-1,SHOWTV 2
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_720p.m3u8
-#EXTINF:-1,STAR TV
-https://tr.canlitv.watch/cixo/p/cf7a81ea05fdacfe4b49.m3u8?u=aHR0cHM6Ly9kb2d1cy5kYWlvbmNkbi5uZXQvc3RhcnR2L3N0YXJ0dl83MjBwLm0zdTg_c2lnPThhNjc5OTUxMTM4ZjY4ZWM4ZmZkMzA5ZjUyZGI0NDE0JnNpZD04YmJhanVwcHM0bDEmYXBwPWEyMGFjNDFlLWJkYzMtNGFhMS05MzRkLTI2YjQ4NDQ4MGFjOSZjZT0z&k=61&y=1&i=0
 #EXTINF:-1,KANAL D
 https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 #EXTINF:-1,KANAL D 2
